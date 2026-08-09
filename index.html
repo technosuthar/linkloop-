@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linkloop — All your links, one place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="glow one"></div><div class="glow two"></div>
+  <header><a class="brand" href="#"><span>✦</span> linkloop</a><nav><a href="#how">How it works</a><button class="share-top" id="shareTop">Share profile ↗</button></nav></header>
+  <main>
+    <section class="intro"><div class="eyebrow">YOUR DIGITAL FRONT DOOR</div><h1>Everywhere you are.<br><em>One link to share.</em></h1><p>Collect your socials, projects and favorite corners of the internet in one beautiful place.</p><div class="url-pill"><span>linkloop.me/</span><strong id="slugText">alex-morgan</strong><button id="copyLink">Copy link</button></div></section>
+    <section class="workspace">
+      <div class="phone">
+        <div class="phone-top"><i></i><span></span></div>
+        <div class="profile"><div class="avatar">AM</div><h2 id="previewName">Alex Morgan</h2><p id="previewBio">designer · storyteller · human</p></div>
+        <div class="preview-links" id="previewLinks"></div>
+        <small>✦ linkloop</small>
+      </div>
+      <div class="editor">
+        <div class="editor-head"><div><span class="eyebrow">YOUR LINK BOARD</span><h2>Make it yours</h2></div><button class="edit-profile" id="editProfile">Edit profile</button></div>
+        <p class="subtle">Add the places your people can find you.</p>
+        <div class="link-list" id="linkList"></div>
+        <button class="add-link" id="addLink"><span>+</span> Add a new link</button>
+      </div>
+    </section>
+    <section class="how" id="how"><span class="eyebrow">ONE LINK, EVERYWHERE</span><div><h2>Less searching.<br><em>More connecting.</em></h2><p>Put your Linkloop in your bio, portfolio, email signature, or wherever your audience meets you.</p></div><div class="steps"><span>01<br><b>Add your links</b></span><span>02<br><b>Make it yours</b></span><span>03<br><b>Share everywhere</b></span></div></section>
+  </main>
+  <dialog id="linkDialog"><form method="dialog"><button class="close" value="cancel">×</button><span class="eyebrow" id="dialogLabel">NEW LINK</span><h2 id="dialogTitle">Add a link</h2><label>Platform<input id="platformInput" placeholder="Instagram, Website, YouTube..." required></label><label>Link URL<input id="urlInput" type="url" placeholder="https://" required></label><div class="dialog-actions"><button value="cancel" class="secondary">Cancel</button><button id="saveLink" value="default">Save link</button></div></form></dialog>
+  <dialog id="profileDialog"><form method="dialog"><button class="close" value="cancel">×</button><span class="eyebrow">PROFILE</span><h2>Your public card</h2><label>Name<input id="nameInput" required></label><label>Short bio<input id="bioInput" required></label><label>Your Linkloop handle<input id="slugInput" required></label><div class="dialog-actions"><button value="cancel" class="secondary">Cancel</button><button id="saveProfile" value="default">Save changes</button></div></form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
